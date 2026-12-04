@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | To-Do Application</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">✓</span>
+                <h2>TaskFlow</h2>
+            </div>
+
+            <div class="sidebar-menu">
+                <p class="menu-heading">MENU</p>
+
+                <a href="#all-tasks" class="menu-item active">
+                    <span>▦</span> All Tasks
+                </a>
+
+                <a href="#pending" class="menu-item">
+                    <span>◷</span> Pending Tasks
+                </a>
+
+                <a href="#completed" class="menu-item">
+                    <span>✓</span> Completed Tasks
+                </a>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>Stay Productive!</p>
+                <small>Organize your day, achieve your goals.</small>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+                <div>
+                    <h3>My Workspace</h3>
+                    <p>Manage your daily activities</p>
+                </div>
+
+                <div class="profile">
+                    <div class="profile-icon"> YR</div>
+                    <span>My Tasks</span>
+                </div>
+            </header>
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <div>
+                    <p class="welcome-label">YOUR PRODUCTIVITY DASHBOARD</p>
+                    <h1>Good Day! 👋</h1>
+                    <p class="welcome-text">
+                        Stay focused, stay organized and get things done.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats-container">
+
+                <div class="stat-card total-card">
+                    <div class="stat-icon">▦</div>
+                    <p>Total Tasks</p>
+                    <h2 id="total-count">0</h2>
+                </div>
+
+                <div class="stat-card pending-card">
+                    <div class="stat-icon">◷</div>
+                    <p>Pending Tasks</p>
+                    <h2 id="pending-count">0</h2>
+                </div>
+
+                <div class="stat-card completed-card">
+                    <div class="stat-icon">✓</div>
+                    <p>Completed Tasks</p>
+                    <h2 id="completed-count">0</h2>
+                </div>
+
+            </section>
+
+            <!-- Add Task -->
+            <section class="add-task-section">
+
+                <div class="section-heading">
+                    <h2>Add New Task</h2>
+                    <p>Create a task and organize your day.</p>
+                </div>
+
+                <form id="task-form">
+                    <div class="input-container">
+
+                        <input
+                            type="text"
+                            id="task-input"
+                            placeholder="What do you need to accomplish?"
+                            autocomplete="off"
+                            required
+                        >
+
+                        <button type="submit" id="add-task-btn">
+                            + Add Task
+                        </button>
+
+                    </div>
+                </form>
+
+            </section>
+
+            <!-- Task List -->
+            <section class="tasks-section" id="all-tasks">
+
+                <div class="task-header">
+                    <div>
+                        <h2>My Tasks</h2>
+                        <p>Keep track of your activities.</p>
+                    </div>
+
+                    <div class="filter-container">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="pending">Pending</button>
+                        <button class="filter-btn" data-filter="completed">Completed</button>
+                    </div>
+                </div>
+
+                <div id="task-list">
+                    <div class="empty-state">
+                        <div class="empty-icon">📝</div>
+                        <h3>No tasks yet!</h3>
+                        <p>Add your first task and start being productive.</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>© 2026 TaskFlow. Stay Organized. Stay Productive.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
